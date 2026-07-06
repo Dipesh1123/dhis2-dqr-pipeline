@@ -1,0 +1,26 @@
+[project]
+name = "dhis2-dqr-pipeline"
+version = "1.0.0"
+description = "WHO Data Quality Review (DQR) Module 1 analysis pipeline for aggregated DHIS2 exports: completeness, timeliness, consistency over time, outliers, related-indicator pairs, four-year trends, and an external plausibility check against DHS survey estimates."
+authors = [{ name = "Dipesh Shrestha", email = "dpesh.stha2016@gmail.com" }]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = [
+    "DHIS2",
+    "HMIS",
+    "data quality",
+    "WHO DQR",
+    "routine health information systems",
+    "health informatics",
+    "Nepal",
+]
+dependencies = [
+    "xlrd>=2.0.1",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "xlwt>=1.3.0", # only needed to regenerate the synthetic example data
+]

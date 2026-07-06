@@ -1,0 +1,13 @@
+# Real DHIS2 exports must NEVER be committed.
+# Only the synthetic demo files in example_data/ are allowed.
+*.xls
+*.xlsx
+!example_data/*.xls
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "dhis2-dqr-pipeline: WHO DQR Module 1 analysis pipeline for aggregated DHIS2 exports"
+version: 1.0.0
+date-released: 2026-07-02
+license: MIT
+authors:
+  - family-names: Shrestha
+    given-names: Dipesh
+    email: dpesh.stha2016@gmail.com
+    affiliation: "Health Office, Sankhuwasabha District, Koshi Province, Nepal"
+keywords:
+  - DHIS2
+  - HMIS
+  - data quality
+  - WHO DQR
+  - routine health information systems
+  - Nepal
+# After the first Zenodo release, add the concept DOI here, e.g.:
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
+#     description: "Zenodo concept DOI (all versions)"
+# repository-code: "https://github.com/<username>/dhis2-dqr-pipeline"
