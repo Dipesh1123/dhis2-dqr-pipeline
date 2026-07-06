@@ -17,9 +17,11 @@ keywords:
   - WHO DQR
   - routine health information systems
   - Nepal
-# After the first Zenodo release, add the concept DOI here, e.g.:
-# identifiers:
-#   - type: doi
-#     value: 10.5281/zenodo.XXXXXXX
-#     description: "Zenodo concept DOI (all versions)"
-# repository-code: "https://github.com/<username>/dhis2-dqr-pipeline"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21211933
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.21211934
+    description: "Zenodo DOI for v1.0.0"
+repository-code: "https://github.com/Dipesh1123/dhis2-dqr-pipeline"

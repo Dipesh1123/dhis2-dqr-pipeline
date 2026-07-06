@@ -1,5 +1,7 @@
 # dhis2-dqr-pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21211933.svg)](https://doi.org/10.5281/zenodo.21211933)
+
 An open, scripted implementation of the **WHO Data Quality Review (DQR)
 Module 1** desk review for aggregated **DHIS2** exports. One command takes raw
 Excel exports and produces a complete, colour-coded analysis workbook:
@@ -91,8 +93,12 @@ year overlapping the survey's recall window.)
 
 ## Citation
 
-If you use this pipeline, please cite it (see `CITATION.cff`; a Zenodo DOI
-badge will appear here after the first release). The methodological argument
+If you use this pipeline, please cite it as:
+
+> Shrestha D. dhis2-dqr-pipeline: WHO DQR Module 1 analysis pipeline for
+> aggregated DHIS2 exports. Zenodo; 2026. doi:10.5281/zenodo.21211933
+
+(Machine-readable metadata in `CITATION.cff`.) The methodological argument
 behind the \[fx\] pair classification is described in:
 
 > Shrestha D. Routine health information system data quality in a remote hill
